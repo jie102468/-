@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Local Netlify folder
+.netlify/
+dist/
+
+# Local caches and generated previews
+.swift-module-cache/
+desktop-preview.png
+mobile-preview.png
+inventory-preview.png
+
+# Image processing work files
+graded_cars/
+scripts/
+车子照片/
+
+# Unused local image backups
+assets/lc200-vxrgts.jpg
+assets/vehicle-20-two-air.jpg
